@@ -52,7 +52,7 @@ body.locked #lg{display:flex}
 </head>
 <body class="locked">
 <div id="lg"><form class="box" onsubmit="login(event)" autocomplete="on">
-<h1>🔧 FerroLeón ERP</h1><p>Inicia sesión para continuar</p>
+<h1>FerroLeón ERP</h1><p>Inicia sesión para continuar</p>
 <label for="lu">Usuario</label><input id="lu" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
 <label for="lp">Contraseña</label><input id="lp" name="password" type="password" autocomplete="current-password" required>
 <div class="err" id="le" role="alert"></div>
